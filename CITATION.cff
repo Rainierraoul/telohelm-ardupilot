@@ -35,7 +35,7 @@ keywords:
   - ArduPilot
 references:
   - type: software
-    title: "Telohelm: source code and reproduction readers for \"Telohelm: replacing repeated language-model decisions with tested procedures in a changing task\""
+    title: "Telohelm: source code and reproduction readers for \"Telohelm: replacing repeated language-model decisions with tested procedures\""
     version: 0.1.0
     doi: 10.5281/zenodo.23993336
     authors:
