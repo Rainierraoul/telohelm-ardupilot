@@ -1,6 +1,6 @@
 # Telohelm on ArduPilot
 
-This repository holds the code, protocols and analysis for 'Code that never ran: testing and repairing flight procedures that a language model writes for ArduPilot in simulation' by Simon Vajda, Applied Artificial Intelligence Initiative, Deakin University. Paper status: in preparation. The study records are a separate deposit, described below.
+This repository holds the code, protocols and analysis for 'Code that never ran: testing and repairing flight procedures that a language model writes for ArduPilot in simulation' by Simon Vajda, Applied Artificial Intelligence Initiative, Deakin University. Paper status: submitted to the Journal of Intelligent & Robotic Systems in November 2026. The study records are a separate deposit, described below.
 
 Telohelm has a language model write a short Python procedure that flies a multirotor under the ArduPilot autopilot. A monitor that the model cannot change flies each procedure on test flights in simulation and adopts it only if it meets the goal on every one. An adopted procedure then flies with no model. The learning core is a separate release, Telohelm 0.1.0 (https://doi.org/10.5281/zenodo.23993336, https://github.com/Rainierraoul/telohelm).
 
